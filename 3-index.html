@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edits Easy</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Edits Easy</h1>
+  <p>Talk to your video. Say what you want, and the cut list and captions update. Made for Indian creators, coaches and small brands who mix languages.</p>
+</header>
+<main>
+  <section class="panel" id="left">
+    <h2>1. Your words</h2>
+    <p class="hint">Paste the transcript of your video. Use "..." where you pause. Timing is estimated from the words per minute, not from audio.</p>
+    <textarea id="transcript" rows="7" spellcheck="false"></textarea>
+    <label>Speaking pace <input id="wpm" type="range" min="90" max="220" value="150"> <output id="wpmOut">150</output> wpm</label>
+    <label class="file">Optional: preview on your own video (stays in your browser) <input id="video" type="file" accept="video/*"></label>
+    <button id="load">Load transcript</button>
+
+    <h2>2. Tell it what to do</h2>
+    <div class="say">
+      <input id="command" placeholder='Try: remove fillers and silences, trim to 20 seconds' aria-label="edit command">
+      <button id="send">Do it</button>
+      <button id="mic" title="Speak your command">Speak</button>
+    </div>
+    <div id="chips"></div>
+    <ul id="log" aria-live="polite"></ul>
+  </section>
+  <section class="panel" id="right">
+    <h2>3. Result</h2>
+    <div id="stage" class="a169"><video id="player" playsinline muted></video><div id="caption"></div><div id="badge"></div></div>
+    <div class="row"><button id="play">Play the cut</button><span id="clock">0.0s</span><span id="duration"></span></div>
+    <div id="words" aria-label="transcript, click a word to cut or restore it"></div>
+    <h3>Cut list</h3>
+    <ol id="segments"></ol>
+    <button id="export">Download edit plan (JSON)</button>
+    <p class="hint" id="status">Nothing is posted anywhere. This tool builds a plan and a preview only.</p>
+  </section>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
