@@ -1,0 +1,37 @@
+{
+  "id": "sfx/ui-animations",
+  "version": 1,
+  "status": "imported",
+  "owner": "ishaan",
+  "files": [
+    "ui-animations.mp3"
+  ],
+  "kind": "sfx",
+  "name": "ui-animations.mp3",
+  "provenance": {
+    "source": "metahack",
+    "path": "/assets/sfx-style1/ui-animations.mp3"
+  },
+  "summary": "other sound; fits list-item",
+  "tags": [
+    "other",
+    "style1"
+  ],
+  "weight": 0.7,
+  "data": {
+    "category": "other",
+    "fits": [
+      {
+        "event": "list-item",
+        "rank": 1,
+        "levelDb": -26,
+        "align": "start"
+      }
+    ],
+    "slices": "onsets",
+    "licence": "owner's Style 1 pack (Ishaan)",
+    "kits": [
+      "style1"
+    ]
+  }
+}

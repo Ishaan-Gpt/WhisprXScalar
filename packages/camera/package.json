@@ -1,0 +1,8 @@
+{
+  "name": "@editeasy/camera",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "63 camera moves as keyword-callable deterministic code (from Moovi). Library items camera/* point here.",
+  "exports": { ".": "./src/index.ts" }
+}

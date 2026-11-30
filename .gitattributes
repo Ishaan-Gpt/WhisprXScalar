@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.wav binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
+*.onnx binary
+*.tflite binary
+*.cube text
+*.png binary
+*.jpg binary
+*.webm binary

@@ -1,0 +1,27 @@
+{
+  "name": "editeasy",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Edit Easy: AI video editing engine. Starts from the knowledge library; the first template engine comes next.",
+  "type": "module",
+  "packageManager": "pnpm@11.8.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lib:check": "tsx packages/library/src/cli.ts check",
+    "lib:build": "tsx packages/library/src/cli.ts build",
+    "lib:find": "tsx packages/library/src/cli.ts find",
+    "lib:new": "tsx packages/library/src/cli.ts new",
+    "lib:measure": "tsx packages/library/src/cli.ts measure",
+    "ci": "pnpm typecheck && pnpm test && pnpm lib:check"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
