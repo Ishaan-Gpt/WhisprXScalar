@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# media you edit and everything the engine writes: never in git
+data/
+out/
+*.log
+library/dist/
+.cache/
+# only library media and vendor media are committed; loose videos never are
+*.mp4
+*.mov
+*.webm
+!library/**/*.webm
